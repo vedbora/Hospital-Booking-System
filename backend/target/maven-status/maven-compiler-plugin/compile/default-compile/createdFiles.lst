@@ -1,0 +1,12 @@
+com\medicare\util\DatabaseConnection.class
+com\medicare\dao\AppointmentDAO.class
+com\medicare\dao\DoctorDAO.class
+com\medicare\listener\ApplicationInitializer.class
+com\medicare\servlet\DoctorServlet.class
+com\medicare\servlet\UserServlet.class
+com\medicare\filter\CorsFilter.class
+com\medicare\dao\UserDAO.class
+com\medicare\model\User.class
+com\medicare\model\Doctor.class
+com\medicare\servlet\AppointmentServlet.class
+com\medicare\model\Appointment.class
