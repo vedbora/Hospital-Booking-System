@@ -783,9 +783,9 @@ const PatientDashboard = ({ user, onNavigate, onLogout }: { user: User; onNaviga
         // Default doctors
         const defaultDoctors = [
           { id: '1', name: 'Dr. Om Jain', specialization: 'Cardiologist', experience: '10 years', email: 'om@clinic.com', mobile: '+91 9876543211' },
-          { id: '2', name: 'Dr. Michael Chen', specialization: 'Neurologist', experience: '8 years', email: 'michael@clinic.com', mobile: '+91 9876543212' },
+          { id: '2', name: 'Dr. Ritesh Bindu', specialization: 'Neurologist', experience: '25 years', email: 'ritesh@clinic.com', mobile: '+91 9876543212' },
           { id: '3', name: 'Dr. Priya Sharma', specialization: 'Dermatologist', experience: '12 years', email: 'priya@clinic.com', mobile: '+91 9876543213' },
-          { id: '4', name: 'Dr. James Wilson', specialization: 'Orthopedic', experience: '15 years', email: 'james@clinic.com', mobile: '+91 9876543214' }
+          { id: '4', name: 'Dr. Siddhnat Bora', specialization: 'Orthopedic', experience: '15 years', email: 'siddhnat@clinic.com', mobile: '+91 9876543214' }
         ];
         localStorage.setItem('doctors', JSON.stringify(defaultDoctors));
         setDoctors(defaultDoctors);
